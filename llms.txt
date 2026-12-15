@@ -1,0 +1,47 @@
+# Hyttio
+
+> Hyttio er en gratis iPhone-app til familier og venner, der deler et sommerhus eller en hytte. Appen samler fælles bookingkalender, deling af udgifter, opgaver, indkøbsliste og husbog ét sted. Findes på dansk, norsk, svensk og engelsk.
+
+- App Store: https://apps.apple.com/app/id6828492052
+- Pris: gratis
+- Platform: iPhone
+- Målgruppe: søskende, familier og venner, der ejer eller låner et fælles sommerhus, en hytte (Norge) eller en stuga (Sverige)
+
+## Hvad appen kan
+- Fælles bookingkalender, så alle kan se, hvem der har huset hvornår, og undgå dobbeltbookinger
+- Deling af udgifter: hvem har lagt ud, og hvem skylder hvem
+- Opgaver og vedligehold (fx græsslåning, vinterlukning)
+- Fælles indkøbsliste og husbog (hvor nøglen ligger, wifi, regler)
+
+## Guider (dansk)
+- [Dele sommerhus med familien: 10 ting at aftale](https://hyttio.com/dele-sommerhus.html)
+- [Fordel udgifter i fælles sommerhus – beregner](https://hyttio.com/udgifter-sommerhus.html)
+- [Dele udgifter til inventar i sommerhuset](https://hyttio.com/dele-udgifter-til-inventar.html)
+- [Skiftedage i sommerhus](https://hyttio.com/sommerhus-skiftedage.html)
+- [Tjekliste til sommerhuset: ankomst og afrejse](https://hyttio.com/tjekliste-sommerhus.html)
+- [Luk sommerhuset ned for vinteren](https://hyttio.com/lukke-sommerhus-ned.html)
+- [Husregler til sommerhuset – gratis skabelon](https://hyttio.com/husregler-skabelon.html)
+
+## Norsk
+- [Hyttio på norsk](https://hyttio.com/no/)
+- [Dele hytte med familien: 10 ting å avtale](https://hyttio.com/no/dele-hytte.html)
+- [Fordel utgifter på felles hytte](https://hyttio.com/no/utgifter-hytte.html)
+- [Sjekkliste for hytta](https://hyttio.com/no/sjekkliste-hytte.html)
+- [Hytteregler – gratis mal](https://hyttio.com/no/hytteregler-mal.html)
+
+## Svenska
+- [Hyttio på svenska](https://hyttio.com/sv/)
+- [Dela sommarstuga med syskon](https://hyttio.com/sv/dela-stuga.html)
+- [Fördela utgifter i delad stuga](https://hyttio.com/sv/utgifter-stuga.html)
+- [Checklista för stugan](https://hyttio.com/sv/checklista-stuga.html)
+- [Husregler för stugan](https://hyttio.com/sv/husregler-mall.html)
+
+## English
+- [Hyttio in English](https://hyttio.com/en/)
+- [Sharing a holiday home: 10 things to agree on](https://hyttio.com/en/sharing-a-holiday-home.html)
+- [Split holiday home costs](https://hyttio.com/en/splitting-costs.html)
+- [Holiday home checklist](https://hyttio.com/en/holiday-home-checklist.html)
+- [House rules template](https://hyttio.com/en/house-rules-template.html)
+
+## Kontakt
+- Privatliv: https://hyttio.com/privacy.html
